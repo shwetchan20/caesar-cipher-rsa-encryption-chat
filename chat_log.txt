@@ -1,0 +1,37 @@
+
+==================================================
+
+==================================================
+Session started at 2026-04-28 16:41:40 | Mode: Caesar
+==================================================
+==================================================
+[16:41:47] Server | Caesar | cipher: olssv | plain: hello
+[16:41:47] Server | Caesar | cipher: olssv | plain: hello
+[16:42:09] Server | Caesar | cipher: zodla | plain: shwet
+[16:42:09] Server | Caesar | cipher: zodla | plain: shwet
+[16:42:30] Server | Caesar | cipher: hijklmnopqrstuvcwxyza | plain: abcdefghijklmnovpqrst
+[16:42:30] Server | Caesar | cipher: hijklmnopqrstuvcwxyza | plain: abcdefghijklmnovpqrst
+
+==================================================
+
+==================================================
+Session started at 2026-04-28 17:59:02 | Mode: Caesar
+Session started at 2026-04-28 17:59:02 | Mode: Caesar
+==================================================
+==================================================
+[17:59:10] Client | Caesar | cipher: pmttw | plain: hello
+[17:59:10] Client | Caesar | cipher: pmttw | plain: hello
+[17:59:24] Server | Caesar | cipher: owwl bw amm gwc | plain: good to see you
+[17:59:24] Server | Caesar | cipher: owwl bw amm gwc | plain: good to see you
+[18:07:07] Server | Caesar | cipher: amf | plain: sex
+[18:07:07] Server | Caesar | cipher: amf | plain: sex
+[18:07:13] Server | Caesar | cipher: iun | plain: amf
+[18:07:13] Server | Caesar | cipher: iun | plain: amf
+[18:07:31] Server | Caesar | cipher: ijklmnopqrstuvwxyzab | plain: abcdefghijklmnopqrst
+[18:07:31] Server | Caesar | cipher: ijklmnopqrstuvwxyzab | plain: abcdefghijklmnopqrst
+[18:07:54] Server | Caesar | cipher: cdefgh | plain: uvwxyz
+[18:07:54] Server | Caesar | cipher: cdefgh | plain: uvwxyz
+[18:08:19] Server | Caesar | cipher: sey | plain: kwq
+[18:08:19] Server | Caesar | cipher: sey | plain: kwq
+[18:08:24] Server | Caesar | cipher: sex | plain: kwp
+[18:08:24] Server | Caesar | cipher: sex | plain: kwp

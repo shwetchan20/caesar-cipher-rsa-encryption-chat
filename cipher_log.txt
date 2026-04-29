@@ -1,0 +1,14 @@
+
+=======================================================
+SESSION | 2026-04-29 14:12:01 | Mode: Caesar | Node: SERVER
+=======================================================
+[14:12:11] RECV | Caesar | FROM:CLIENT | cipher: vszzc | plain: hello
+[14:12:20] SENT | Caesar | cipher: vck ofs mci | plain: how are you
+[14:16:37] SENT | Caesar | cipher: vszzc | plain: hello
+
+=======================================================
+SESSION | 2026-04-29 14:18:43 | Mode: Caesar | Node: SERVER
+=======================================================
+[14:18:45] RECV | Caesar | FROM:CLIENT | cipher: vszzc | plain: hello
+[14:18:49] RECV | Caesar | FROM:CLIENT | cipher: vck ofs mci | plain: how are you
+[14:18:58] RECV | Caesar | FROM:CLIENT | cipher: uccr hc gss mci | plain: good to see you
